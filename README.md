@@ -1,6 +1,9 @@
-# Hi there 👋
+# Adriano Lisboa
 
-- 🌱 I’m currently focused on Elixir ecosystem
-- 👯 I’m looking to collaborate on Elixir open-source projects
-- 💬 Ask me about the functional programming, privacy and astronomy
+I write software. Lately most of it teaches AI agents to do real work without making a mess.
 
+The agents are learning fast. I'm still working on the "without making a mess" part myself.
+
+These days I write more instructions for robots than I ever wrote for people. The robots actually read them.
+
+I have 16 public repos here. I remember why I made about half of them.
